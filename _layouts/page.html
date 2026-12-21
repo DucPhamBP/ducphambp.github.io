@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<div class="page">
+  <h1 class="page-title">{{ page.title }}
+    {%- if page.cv_pdf -%}
+      <a class="pdf-link no-print" href="{% include href.html u=page.cv_pdf %}" target="_blank" title="Download PDF"><i class="fas fa-file-pdf"></i></a>
+    {%- endif -%}
+  </h1>
+  {%- if page.description -%}<p class="page-description">{{ page.description }}</p>{%- endif -%}
+  {{ content }}
+</div>

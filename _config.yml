@@ -1,0 +1,70 @@
+# Personal info
+name: Minh Duc Pham
+first_name: Minh Duc
+last_name: Pham
+title: Ph.D. Student @ UTBM and FEMTO-ST Institute
+# Dòng chức danh ở trang About (viết Markdown, có thể gắn link). Nếu bỏ trống thì dùng `title` ở trên.
+about_subtitle: "Ph.D. Student @ [UTBM](https://www.utbm.fr/en/) and [FEMTO-ST Institute](https://www.femto-st.fr/en)"
+email: duc.pham@utbm.fr
+url: https://ducphambp.github.io
+repository: DucPhamBP/ducphambp.github.io
+
+# dark Mode (true/false/never)
+darkmode: false
+
+# social links
+github_username: DucPhamBP
+linkedin_username: duc-pham-5591b7146
+
+# Google Analytics (gtag) 
+gtag: "G-FG7W87X5LZ"
+
+# navigation 
+nav:
+  - title: about
+    url: /
+  - title: cv
+    url: /cv.html
+  - title: projects
+    url: /project.html
+  - title: blog
+    url: /blog.html
+
+# about Section
+about_profile_image: assets/images/profile-about.jpg   # bản cắt 4:5 từ profile.jpg
+about_content: | 
+  I am a PhD student in Computer and Industrial Engineering at 
+  the University of Technology of Belfort-Montbéliard (UTBM) and  FEMTO-ST Institute (DISC Department, OMNI Team), 
+  under the supervision of [Hervé Manier](https://www.femto-st.fr/en/user/954) and [Christelle Bloch](https://www.femto-st.fr/en/femto-people/cbloch).
+
+  My research applies operations research to synchromodal pickup and 
+  delivery problems, using combinatorial optimization, metaheuristics, 
+  stochastic optimization, and reinforcement learning. I am interested in 
+  connecting optimization theory with practical applications in 
+  transportation, logistics and supply chain management.
+
+  Previously, I earned an M.S. in Data Science from the University of Pisa (2026). There, I worked on scenario
+  reduction in stochastic programming with [Antonio Frangioni](https://pages.di.unipi.it/frangio/) and [Benoît Tran](https://benoittran.github.io/),
+  contributing to [SMS++](https://smspp.gitlab.io/smspp-project/index.html), an open-source C++ framework for mathematical modeling.
+  
+  I’m always open to potential collaborations! Feel free to reach out at duc [dot] pham [at] utbm [dot] fr
+
+# footer
+footer_show_references: false
+
+# build settings
+sass:
+  sass_dir: _sass
+  style: compressed
+
+plugins:
+  - jekyll-seo-tag
+
+# don't add in site
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - check.bat
+  - LICENSE
+  - LICENSE-modern-resume-theme

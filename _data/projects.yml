@@ -1,0 +1,88 @@
+- title: "Open-Source SMS++ Contribution: ScenarioReductionSolver"
+  image: "assets/images/SMSpp_logo_mid_noback.png"
+  venue: "Project, 2026"
+  year: 2026
+  links:
+    - name: "Code"
+      url: "https://gitlab.com/smspp/scenarioreductionsolver/"
+- title: "Flight Delay Prediction and Analysis"
+  image: "assets/images/flight delay.webp"
+  venue: "Project Report, 2026"
+  year: 2026
+  links:
+    - name: "Report"
+      url: "assets/Report/Flight_Delay_Prediction_report_Pham_Huynh.pdf"
+    - name: "Code"
+      url: "https://github.com/DucPhamBP/flight_delay_prediction"
+- title: "Develop Business Process Modelling for Dance School"
+  image: "assets/images/1_9gyn7gD076geBNRs5lT2Eg.webp"
+  venue: "Project Report, 2025"
+  year: 2025
+  links:
+    - name: "Report"
+      url: "assets/Report/p56_Dance_en_Pham_Huynh_report.pdf"
+    - name: "Code"
+      url: "https://github.com/DucPhamBP/Dance-School-Business-Process-Modelling"
+- title: "Apply Interior Point Method for Support Vector Machine optimization problem"
+  image: "assets/images/svm-classification.png"
+  venue: "Project Report, 2025"
+  year: 2025
+  links:
+    - name: "Report"
+      url: "assets/Report/IPSVM-report-250703.pdf"
+    - name: "Code"
+      url: "https://github.com/DucPhamBP/Apply-interior-point-method-in-SVM-Classification"
+- title: "Develop ETL pipeline based on Chicago traffic crash dataset"
+  image: "assets/images/downtown-chicago-streets-at-night-brennan-anderson.jpg"
+  venue: "Project Report, 2025"
+  year: 2025
+  links:
+    - name: "Report"
+      url: "assets/Report/LDS_full.pdf"
+    - name: "Code"
+      url: "https://github.com/DucPhamBP/Chicago-Crashes-ETL"
+- title: "Advanced Data Mining on Sportify dataset"
+  image: "assets/images/sportify.jpg"
+  venue: "Project Report, 2024"
+  year: 2024
+  links:
+    - name: "Report"
+      url: "assets/Report/Project_Pham_Gonzo_Gelsomino.pdf"
+    - name: "Code 1"
+      url: "https://github.com/DucPhamBP/Data-Mining-Fudamentals"
+    - name: "Code 2"
+      url: "https://github.com/DucPhamBP/Data-Mining-Advanced-Topics-and-Applications"
+- title: "Adjusting the Outputs of a Classifier to New A Priori Probabilities"
+  image: "assets/images/math.png"
+  venue: "Project, 2024"
+  year: 2024
+  links:
+    - name: "Slide"
+      url: "assets/Report/Statistics_Report.pdf"
+    - name: "Code"
+      url: "https://github.com/DucPhamBP/Adjusting-the-Outputs-of-a-Classifier-to-New-A-Priori-Probabilities"
+- title: "Analysis and improvement of a production process through Lean - Six Sigma: a case-study at Spartronics Vietnam"
+  image: "assets/images/convex_optimization.jpg"
+  venue: "In Master's Thesis, 2022"
+  year: 2022
+  links:
+    - name: "Thesis"
+      url: "assets/[Pham Minh Duc]_Final Master Thesis.pdf"
+- title: "Apply DMAIC to reduce labor time for a Core-Bedding product at II-VI Vietnam Co., Ltd"
+  image: "assets/images/bedding.jpg"
+  venue: "In Bachelor's Thesis, 2018"
+  year: 2018
+- title: "Implement Lean Manufacturing techniques to minimize Wastes and Develop Standard Operating Procedures for the Bedding Product at II-VI Vietnam Co., Ltd"
+  image: "assets/images/machines-systems-laser-cutting-drilling.jpg"
+  venue: "In Bachelor Internship's Report, 2018"
+  year: 2018
+  links:
+    - name: "Report"
+      url: "assets/Abstract bachelor internship report.pdf"
+- title: "Factors Affecting Students' Purchasing Decision of Vietnamese Consumer Goods at Hochiminh City of Technology and Education"
+  image: "assets/images/factor.png"
+  venue: "Project Report, 2017"
+  year: 2017
+  links:
+    - name: "Report"
+      url: "assets/[Pham Minh Duc]_Scientific Research_Factors affecting students' puscharsing decisions of Vietnamese consumer goods at HCMUTE.pdf"

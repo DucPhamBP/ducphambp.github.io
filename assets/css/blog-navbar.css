@@ -1,0 +1,43 @@
+/* Thanh menu trên cùng của các bài blog: giống thanh menu của site (Roboto, chữ thường, nút sáng/tối). */
+.site-bar, .site-bar * { box-sizing: border-box; }
+.site-bar {
+  background: #fff;
+  border-bottom: 1px solid rgba(0,0,0,.1);
+  position: sticky; top: 0; z-index: 1000;
+  font-family: Roboto, sans-serif; font-weight: 300; line-height: 1.5;
+}
+.site-bar-inner {
+  max-width: 930px; margin: 0 auto; padding: 0 15px;
+  min-height: 56px; display: flex; justify-content: space-between; align-items: center;
+}
+.site-bar a { text-decoration: none; font-family: Roboto, sans-serif; }
+.site-bar .brand { color: #000; font-size: 20px; font-weight: 300; }
+.site-bar .brand b { font-weight: 700; }
+.site-bar ul { list-style: none; margin: 0; padding: 0; display: flex; align-items: center; }
+.site-bar li { margin: 0 0 0 16px; padding: 0; }
+.site-bar li a { color: #000; font-size: 16px; font-weight: 300; }
+.site-bar li a:hover, .site-bar li a.active { color: #0076df; }
+.site-bar #theme-toggle {
+  background: none; border: 0; padding: 0 0 0 4px; margin: 0; box-shadow: none;
+  display: inline-block; vertical-align: middle;
+  font-family: Roboto, sans-serif; font-weight: 400; color: #000; font-size: 16px; line-height: 24px; height: 24px; cursor: pointer;
+}
+.site-bar #theme-toggle:hover { color: #0076df; }
+
+/* Chế độ tối cho bài viết (dùng chung lựa chọn với trang chính) */
+html[data-theme="dark"] body { background-color: #1c1c1d; color: #e8e8e8; }
+html[data-theme="dark"] .site-bar { background: #1c1c1d; border-bottom-color: rgba(255,255,255,.1); }
+html[data-theme="dark"] .site-bar .brand,
+html[data-theme="dark"] .site-bar li a,
+html[data-theme="dark"] .site-bar #theme-toggle { color: #e8e8e8; }
+html[data-theme="dark"] .site-bar li a:hover,
+html[data-theme="dark"] .site-bar li a.active,
+html[data-theme="dark"] .site-bar #theme-toggle:hover { color: #2698ba; }
+html[data-theme="dark"] .content a { color: #2698ba; }
+html[data-theme="dark"] .date { color: #aaa; }
+html[data-theme="dark"] blockquote { color: #ccc; border-left-color: #555; }
+html[data-theme="dark"] .scenario-table th,
+html[data-theme="dark"] .scenario-table td { border-color: #777; }
+html[data-theme="dark"] .scenario-table th { background-color: #333; }
+html[data-theme="dark"] pre code.hljs { background: #26272a; color: #e8e8e8; border-color: #444; }
+html[data-theme="dark"] .content img { background: #fff; }

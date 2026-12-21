@@ -1,0 +1,1 @@
+{%- assign u = include.u | strip -%}{%- assign pfx = u | slice: 0, 4 -%}{%- if pfx == 'http' or pfx == 'mail' -%}{{ u }}{%- else -%}{{ u | replace: ' ', '%20' | replace: '[', '%5B' | replace: ']', '%5D' | relative_url }}{%- endif -%}

@@ -1,0 +1,13 @@
+<div class="about" id="about">
+  <h1 class="about-name"><b>{{ site.first_name }}</b> {{ site.last_name }}</h1>
+  <p class="about-title">{%- if site.about_subtitle -%}{{ site.about_subtitle | markdownify | remove: "<p>" | remove: "</p>" | strip }}{%- else -%}{{ site.title | escape }}{%- endif -%}</p>
+  <div class="about-text">{{ site.about_content | strip | markdownify }}</div>
+  {%- if site.about_profile_image -%}
+  <img class="about-photo no-print" src="{{ site.about_profile_image | relative_url }}" alt="{{ site.name | escape }}">
+  {%- endif -%}
+  <ul class="about-icons">
+    {%- if site.email -%}<li><a href="mailto:{{ site.email }}" title="Email"><i class="fas fa-envelope"></i></a></li>{%- endif -%}
+    {%- if site.github_username -%}<li><a target="_blank" href="https://github.com/{{ site.github_username }}" title="GitHub"><i class="fab fa-github"></i></a></li>{%- endif -%}
+    {%- if site.linkedin_username -%}<li><a target="_blank" href="https://www.linkedin.com/in/{{ site.linkedin_username }}" title="LinkedIn"><i class="fab fa-linkedin"></i></a></li>{%- endif -%}
+  </ul>
+</div>

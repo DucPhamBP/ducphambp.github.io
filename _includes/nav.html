@@ -1,0 +1,31 @@
+<header class="site-nav no-print">
+  <div class="site-wrap nav-inner">
+    <a class="brand" href="{{ '/' | relative_url }}"><b>{{ site.first_name }}</b> {{ site.last_name }}</a>
+    <ul>
+      {%- for item in site.nav -%}
+        {%- assign active = false -%}
+        {%- if item.url == '/' and page.url == '/' -%}{%- assign active = true -%}{%- endif -%}
+        {%- if item.url != '/' and page.url == item.url -%}{%- assign active = true -%}{%- endif -%}
+        <li><a href="{{ item.url | relative_url }}"{% if active %} class="active"{% endif %}>{{ item.title }}</a></li>
+      {%- endfor -%}
+      <li><button id="theme-toggle" type="button" title="Đổi giao diện sáng / tối" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button></li>
+    </ul>
+  </div>
+</header>
+<script>
+  (function () {
+    var btn = document.getElementById('theme-toggle');
+    function icon() {
+      var dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      btn.innerHTML = dark ? '<i class="fas fa-sun"></i>' : '<i class="fas fa-moon"></i>';
+    }
+    icon();
+    btn.addEventListener('click', function () {
+      var dark = document.documentElement.getAttribute('data-theme') === 'dark';
+      var next = dark ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('theme', next); } catch (e) {}
+      icon();
+    });
+  })();
+</script>

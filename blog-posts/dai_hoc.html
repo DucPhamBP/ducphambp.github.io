@@ -27,20 +27,48 @@
       gtag('js', new Date());
       gtag('config', 'G-FG7W87X5LZ');
     </script>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700" />
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.11.2/css/all.css" />
+  <link rel="stylesheet" href="../assets/css/blog-navbar.css" />
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (!t) { t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light'; }
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
 </head>
 <body>
 
   <!-- Navbar -->
-  <header class="main-navbar">
-    <div class="navbar-container">
-      <div class="navbar-left"><a href="../index.html">Homepage</a></div>
-      <nav class="navbar-right">
-        <a href="../index.html#about">About</a>
-        <a href="../project.html">Project</a>
-        <a href="../blog.html" class="active">Blog</a>
-      </nav>
+  <header class="site-bar">
+    <div class="site-bar-inner">
+      <a class="brand" href="../index.html"><b>Minh Duc</b> Pham</a>
+      <ul>
+        <li><a href="../index.html">about</a></li>
+        <li><a href="../cv.html">cv</a></li>
+        <li><a href="../project.html">projects</a></li>
+        <li><a href="../blog.html" class="active">blog</a></li>
+        <li><button id="theme-toggle" type="button" title="Đổi giao diện sáng / tối" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button></li>
+      </ul>
     </div>
   </header>
+  <script>
+    (function () {
+      var btn = document.getElementById('theme-toggle');
+      function icon() {
+        btn.innerHTML = document.documentElement.getAttribute('data-theme') === 'dark' ? '<i class="fas fa-sun"></i>' : '<i class="fas fa-moon"></i>';
+      }
+      icon();
+      btn.addEventListener('click', function () {
+        var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', next);
+        try { localStorage.setItem('theme', next); } catch (e) {}
+        icon();
+      });
+    })();
+  </script>
 
 
   <!-- Main content -->

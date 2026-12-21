@@ -1,0 +1,91 @@
+- title: General Information
+  type: map
+  contents:
+    - name: Full Name
+      value: Minh Duc Pham
+    - name: Position
+      value: Ph.D. Student at UTBM and FEMTO-ST Institute
+    - name: Email
+      value: duc.pham@utbm.fr
+    - name: Languages
+      value: Vietnamese (native), English (fluent), French (learning)
+
+- title: Education
+  type: time_table
+  contents:
+    - title: PhD in Computer and Industrial Engineering
+      institution: University of Technology of Belfort-Montbéliard, France
+      year: Oct 2029 (exp.)
+    - title: MSc in Data Science and Business Informatics
+      institution: University of Pisa, Italy
+      year: Jul 2026
+    - title: MSc in Production Engineering and Management (Double Degree)
+      institution: University of Trieste, Italy & TH OWL, Germany
+      year: Mar 2022
+    - title: Bachelor's Degree in Industrial Management
+      institution: Ho Chi Minh City University of Technology and Engineering, Vietnam
+      year: Sep 2018
+
+- title: Research Experience
+  type: time_table
+  contents:
+    - title: Ph.D. Researcher
+      institution: FEMTO-ST Institute, Belfort, France
+      year: Oct 2026 - Present
+      location: Belfort, France
+      maindescription: "DISC Department, OMNI Team. Supervisors: <a href=\"https://www.femto-st.fr/en/user/954\" target=\"_blank\" rel=\"noopener\">Hervé Manier</a>, <a href=\"https://www.femto-st.fr/en/femto-people/cbloch\" target=\"_blank\" rel=\"noopener\">Christelle Bloch</a>"
+      description:
+        - "Research on synchromodal transportation: routing and synchronization of multimodal pickup and delivery."
+    - title: Master's Thesis Researcher
+      institution: University of Pisa, Italy
+      year: Oct 2025 - Jun 2026
+      location: Pisa, Italy
+      maindescription: "Supervisors: <a href=\"https://pages.di.unipi.it/frangio/\" target=\"_blank\" rel=\"noopener\">Antonio Frangioni</a>, <a href=\"https://benoittran.github.io/\" target=\"_blank\" rel=\"noopener\">Benoît Tran</a>"
+      description:
+        - "Developed a cost-based scenario reduction algorithm in two-stage stochastic programming, contributed to open-source <a href=\"https://smspp.gitlab.io/smspp-project/index.html\" target=\"_blank\" rel=\"noopener\">SMS++</a>."
+        - "Benchmarked against four heuristics: smaller optimality gaps under strong scenario reduction."
+
+- title: Work Experience
+  type: time_table
+  contents:
+    - title: Business Analyst
+      institution: Weave Services Limited, Hong Kong (remote)
+      year: Jun 2022 - Aug 2023
+      location: Hong Kong (remote)
+      description:
+        - "Developed an automated scheduling engine based on integer programming (200+ SKUs) for a footwear manufacturing client, allocating molds and machine capacity across shifts."
+        - "Built MIP models for multi-constraint capacity planning aligned with operator productivity."
+    - title: Production Engineer
+      institution: Spartronics Vietnam, Binh Duong, Vietnam
+      year: Feb 2021 - May 2022
+      location: Binh Duong, Vietnam
+      description:
+        - "Redesigned the SMT changeover process for two high-volume products; setup time reduced by 50% and OEE increased to 82%."
+        - "Increased first pass yield of a 21 SKUs product line to 98.9%, saving about $35k in 2022."
+    - title: Production Engineer
+      institution: Coherent Corp. (formerly II-VI Vietnam), Binh Duong, Vietnam
+      year: Dec 2017 - Sep 2019
+      location: Binh Duong, Vietnam
+      description:
+        - "Built weekly and daily production schedules (200 SKUs) from master production plans."
+        - "Reduced labor time per unit from 0.38 to 0.23 hours on a core product line."
+    - title: Teaching Assistant
+      institution: Ho Chi Minh City University of Technology and Engineering, Vietnam
+      year: Sep 2016 - Dec 2016
+      location: HCMC, Vietnam
+      description:
+        - "Taught the Mathematical Programming course: LP formulation and solution methods (Simplex, Graphical), facility location, resource allocation, project scheduling (CPM, Gantt)."
+
+- title: Skills
+  type: map
+  contents:
+    - name: Programming
+      value: Python, C++, MATLAB, R, AMPL, SQL, LaTeX
+    - name: Modelling Systems
+      value: AMPL, Pyomo, PuLP, SMS++
+    - name: Solvers
+      value: CPLEX, Gurobi, HiGHS, SCIP
+    - name: Machine Learning
+      value: PyTorch, TensorFlow, scikit-learn, PySpark
+    - name: Data Visualization
+      value: Microsoft Power BI
