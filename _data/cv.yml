@@ -80,7 +80,7 @@
   type: map
   contents:
     - name: Programming
-      value: Python, C++, MATLAB, R, AMPL, SQL, LaTeX
+      value: Python, C++, MATLAB, SQL, LaTeX
     - name: Modelling Systems
       value: AMPL, Pyomo, PuLP, SMS++
     - name: Solvers
